@@ -20,9 +20,9 @@
      when: action == "create"
      register: ec2_output 
 
-   - name: print ec2 instnaces output 
-     debug: 
-      msg : "{{ ec2_output }}" 
+  #  - name: print ec2 instnaces output 
+  #    debug: 
+  #     msg : "{{ ec2_output }}" 
 
    - name: create route53 records 
      amazon.aws.route53:
