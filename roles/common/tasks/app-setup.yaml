@@ -24,8 +24,8 @@
 
    - name: download cataloge app code 
      get_url: 
-       url: https://raw.githubusercontent.com/daws-92s/roboshop-documentation/refs/heads/main/artifacts/component-v4.zip
-       dest: /tmp/component.zip
+       url: https://raw.githubusercontent.com/daws-92s/roboshop-documentation/refs/heads/main/artifacts/{{ component }}-v4.zip
+       dest: /tmp/{{ component }}.zip
 
    - name: unzip catalogie app code 
      unarchive:
