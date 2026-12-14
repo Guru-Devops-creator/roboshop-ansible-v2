@@ -1,0 +1,34 @@
+   - name: Create system user 
+     user:
+      name: roboshop
+      system: true #by default it is true only 
+      create_home: false 
+      home: /app
+      shell: /sbin/nologin
+      comment: roboshop system user 
+
+   - name: remve existing app directory
+     file:
+      path: /app
+      state: absent
+
+   - name: remove component zip
+     file:
+      path: /tmp/component.zip
+      state: absent 
+     
+   - name: create app directory if does not exist 
+     file:
+      name: /app
+      state: directory
+
+   - name: download cataloge app code 
+     get_url: 
+       url: https://raw.githubusercontent.com/daws-92s/roboshop-documentation/refs/heads/main/artifacts/component-v4.zip
+       dest: /tmp/component.zip
+
+   - name: unzip catalogie app code 
+     unarchive:
+       src: /tmp/component.zip
+       dest: /app 
+       remote_src: yes 
