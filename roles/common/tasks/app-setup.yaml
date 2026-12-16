@@ -12,9 +12,9 @@
       path: /app
       state: absent
 
-   - name: remove component zip
+   - name: remove {{ component }}.zip
      file:
-      path: /tmp/component.zip
+      path: /tmp/{{ component }}.zip
       state: absent 
      
    - name: create app directory if does not exist 
@@ -27,7 +27,7 @@
        url: https://raw.githubusercontent.com/daws-92s/roboshop-documentation/refs/heads/main/artifacts/{{ component }}-v4.zip
        dest: /tmp/{{ component }}.zip
 
-   - name: unzip catalogie app code 
+   - name: unzip {{ component }} app code 
      unarchive:
        src: /tmp/{{ component }}.zip
        dest: /app 
