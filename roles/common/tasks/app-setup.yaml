@@ -22,7 +22,7 @@
       name: /app
       state: directory
 
-   - name: download cataloge app code 
+   - name: download {{ component }} app code 
      get_url: 
        url: https://raw.githubusercontent.com/daws-92s/roboshop-documentation/refs/heads/main/artifacts/{{ component }}-v4.zip
        dest: /tmp/{{ component }}.zip
