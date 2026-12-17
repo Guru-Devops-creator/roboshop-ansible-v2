@@ -3,7 +3,7 @@
 
 - name: install maven and java 25
   dnf:
-   name: 
+  name: 
        - maven
        - java-25-openjdk-devel
        - maven-openjdk25
