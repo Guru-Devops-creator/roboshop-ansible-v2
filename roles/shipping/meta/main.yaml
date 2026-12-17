@@ -1,2 +1,2 @@
-- dependecies:
-    - role: mysql-data
+# - dependecies:
+#     - role: mysql-data
