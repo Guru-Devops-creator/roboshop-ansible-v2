@@ -32,7 +32,7 @@
   tags:
       - mysql 
 
-- name: crate app user 
+- name: crate app user in mysql
   shell: mysql -h {{ mysql_host }} -uroot -p{{ mysql_root_password }} < /app/db/app-user.sql
   tags:
       - mysql 
